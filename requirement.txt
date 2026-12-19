@@ -1,0 +1,9 @@
+langchain
+python-dotenv
+ipykernel
+langchain-community
+langchain_openai
+beautifulsoup4
+faiss-cpu
+streamlit
+langchain_ollama
