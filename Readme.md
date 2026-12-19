@@ -64,9 +64,9 @@ Exploring locally hosted LLMs through Ollama.
 ## Setup
 
 ```bash
-git clone https://github.com/vaibhavvpathak/langchain-llm-playground
+git clone https://github.com/vaibhavvpathak/langchain-llm-playground.git
 
-cd langchain-ollama-prompt-app
+cd langchain-llm-playground
 
 python -m venv venv
 
